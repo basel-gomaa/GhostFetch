@@ -11,7 +11,7 @@
 # rotated query id which logs a warning and carries on when it is missing.
 #
 # h2 comes with the [http2] extra, which the replay engine prefers.
-httpx[http2]==0.28.1
+httpx[http2]==0.29.0
 
 # The analysis and report stage. Still no browser -- these are the vendored
 # processors/ai/reports layer's own dependencies, scanned from its imports:
@@ -23,8 +23,8 @@ httpx[http2]==0.28.1
 #   python-bidi      / PDF, and real pages here post in Arabic
 #
 # reports/dashboard.py writes HTML with the standard library only.
-anthropic>=2.7.0
-reportlab>=4.0
+anthropic>=2.15.0
+reportlab>=5.1.2
 python-dotenv>=1.0
 arabic-reshaper>=3.1.0
 python-bidi>=0.4
